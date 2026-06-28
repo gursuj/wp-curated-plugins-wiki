@@ -1,0 +1,25 @@
+// obsidian ignore patterns for syncthing.
+// these patterns will be synced across all devices automatically.
+// just make sure to set each device's ignore pattern to #include .ignore-patterns.txt
+// source: https://www.youtube.com/watch?v=Lhk1IVCzYiM
+
+// ignore workspace file, which stores editor pane layout, open files
+// can cause issues when syncing
+.obsidian/workspace.json
+// .obsidian/icons // optional
+
+// temporary internal cache
+.obsidian/cache-obsidian.json
+.obsidian/workspace-cache.json
+.obsidian/caches/
+
+// these are device specific so can ignore
+.obsidian/backups/
+
+.obsidian/logs/
+
+// if using smart connections plugin
+// .smart-env/
+
+// mobile specific configs that override default
+.obsidian-mobile
