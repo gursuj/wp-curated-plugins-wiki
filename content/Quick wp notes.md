@@ -1,4 +1,7 @@
 %% use this as sort of quick capture/ brain dump to organize later %%
+
+- also check plugins listed on https://www.searchenginejournal.com/wordpress-plugins/478143/
+
 After enabling search engine indexing, use Google search console to check if page is actually indexed or not, any issues. Can just register domain property under own / company's google account and migrate to client's account later 
 use wp functions for images whenever possible since they automatically add important attributes like width, height, srcset
 
@@ -145,3 +148,7 @@ only ok ish, barebones for free tier. can use to get modern base styles, pre mad
 ## media library organizer plugin recommendation
 - filebird. Unlimited folders on free version. Large install count plus actively audited on wordfence. Doesn't force premium version ads. Doesn't actually move files so no risk of breaking.
 - otherwise folders by premio also looks decent, has media replace features
+
+## wp search regex 
+my recommendation for searc-replace plugins
+tip: in options, select start in Advanced mode
